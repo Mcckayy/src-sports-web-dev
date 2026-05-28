@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SRC Sports Academy Blog – Latest sports news, academy announcements, coach insights, and community updates from Pentecost University." />
+  <title>Blog | SRC Sports Academy – Pentecost University</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- jQuery (required for search in nav.js) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- nav.js injects shared navbar & footer, then calls __srcInitMain -->
+  <script src="../js/nav.js" defer></script>
+  <!-- main.js provides all interactive behaviour -->
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- ── Shared nav injected here by nav.js ── -->
+  <div id="nav-placeholder"></div>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero blog-hero-bg" role="banner">
+    <div class="breadcrumb" aria-label="Breadcrumb navigation">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Blog</span>
+    </div>
+    <span class="page-hero-tag">Community &amp; Updates</span>
+    <h1 class="page-hero-title">Academy <em>Blog</em></h1>
+    <p class="page-hero-desc">
+      News, insights, and stories from coaches, athletes, trainers, students,
+      and parents across the SRC Sports Academy community.
+    </p>
+  </header>
+
+  <!-- MAIN BLOG CONTENT -->
+  <main id="main-content">
+
+    <!-- ── FEATURED POST ── -->
+    <section class="section section-dark" aria-labelledby="featured-heading">
+      <div class="section-header reveal">
+        <span class="section-tag">Editor's Pick</span>
+        <h2 class="section-title" id="featured-heading">Featured <em>Story</em></h2>
+      </div>
+
+      <article class="post-featured reveal" aria-label="Featured blog post">
+        <div class="post-featured-img-wrap">
+          <img
+            src="../images/taekwondo.jpg"
+            alt="Taekwondo athletes competing at the Olympics"
+            class="post-featured-img"
+            loading="eager"
+          />
+        </div>
+        <div class="post-featured-body">
+          <span class="post-featured-category">🥋 Taekwondo</span>
+          <h3 class="post-featured-title">WHY TAEKWONDO IS THE MOST EXCITING ADDITION TO THE ACADEMY</h3>
+          <p class="post-featured-excerpt">
+            Coach Kwame Asante breaks down the explosive new Taekwondo programme —
+            from belt progressions and sparring safety to the surprising fitness
+            and mental-health benefits that are already transforming our first cohort
+            of university students.
+          </p>
+          <div class="post-author">
+            <div class="post-author-avatar" aria-hidden="true">KA</div>
+            <div>
+              <div class="post-author-name">Coach Kwame Asante</div>
+              <div class="post-author-date">5 May 2026 · 6 min read</div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ── POSTS + SIDEBAR LAYOUT ── -->
+    <section class="section section-dark2" aria-labelledby="posts-heading">
+      <div class="blog-layout">
+
+        <!-- Posts column -->
+        <div>
+          <div class="section-header reveal">
+            <span class="section-tag">Latest Posts</span>
+            <h2 class="section-title" id="posts-heading">All <em>Articles</em></h2>
+          </div>
+
+          <!-- Category filter -->
+          <div class="flex-gap-8 mb-24" role="group" aria-label="Filter posts by category">
+            <button class="tag-pill" data-filter="all">All</button>
+            <button class="tag-pill" data-filter="news">Academy News</button>
+            <button class="tag-pill" data-filter="coaching">Coaching</button>
+            <button class="tag-pill" data-filter="community">Community</button>
+            <button class="tag-pill" data-filter="events">Events</button>
+          </div>
+
+          <div class="cards-grid" id="blog-posts-grid" aria-label="Blog posts">
+
+            <!-- Post 1 -->
+            <article class="card reveal" data-category="news" aria-label="Blog post: Wrestling launches at Pentecost">
+              <div class="card-img-wrap">
+                <img
+                  src="../images/wrestling.jpg"
+                  alt="Olympic wrestling match"
+                  class="card-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="card-tag">🤼 Academy News</span>
+                <h3 class="card-title">Wrestling Officially Launches at Pentecost University</h3>
+                <p class="card-desc">The SRC Sports Academy proudly announces the official launch of its Wrestling programme, the first of its kind among Accra universities.</p>
+                <div class="card-meta">
+                  <span>SRC Sports Desk</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>1 May 2026</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>4 min read</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 2 -->
+            <article class="card reveal" data-category="coaching" aria-label="Blog post: Top 5 volleyball drills">
+              <div class="card-img-wrap">
+                <img
+                  src="../images/volleyball.jpg"
+                  alt="Women's volleyball match at the Olympics"
+                  class="card-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="card-tag">📋 Coaching</span>
+                <h3 class="card-title">Top 5 Volleyball Drills for Absolute Beginners</h3>
+                <p class="card-desc">Our lead volleyball coach shares the five essential drills every new player should master in the first month of training — from passing to serve reception.</p>
+                <div class="card-meta">
+                  <span>Coach Ama Boateng</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>28 Apr 2026</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>5 min read</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 3 -->
+            <article class="card reveal" data-category="community" aria-label="Blog post: Community sports day recap">
+              <div class="card-img-wrap">
+                <img
+                  src="../images/handball.jpg"
+                  alt="Handball match in full swing"
+                  class="card-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="card-tag">🏘️ Community</span>
+                <h3 class="card-title">Sowutuom Unites: Our April Community Sports Day Recap</h3>
+                <p class="card-desc">Over 300 community members turned up for the April Sports Day — here's a look at the highlights, the winners, and why these events matter so much to us.</p>
+                <div class="card-meta">
+                  <span>SRC President's Office</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>22 Apr 2026</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>3 min read</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 4 -->
+            <article class="card reveal" data-category="events" aria-label="Blog post: Inter-university volleyball preview">
+              <div class="card-img-wrap">
+                <img
+                  src="../images/gymnastics.jpg"
+                  alt="Gymnastics performance at the 2008 Olympics"
+                  class="card-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="card-tag">🏆 Events</span>
+                <h3 class="card-title">Preview: Inter-University Volleyball Tournament – June 2026</h3>
+                <p class="card-desc">Five universities. One trophy. We break down the teams, the favourites, and what to expect when Pentecost University hosts its first inter-university volleyball tournament.</p>
+                <div class="card-meta">
+                  <span>Events Team</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>18 Apr 2026</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>4 min read</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 5 -->
+            <article class="card reveal" data-category="coaching" aria-label="Blog post: Judo for mental health">
+              <div class="card-img-wrap">
+                <img
+                  src="../images/judo.jpg"
+                  alt="Judo technique at Athens 2004"
+                  class="card-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="card-tag">📋 Coaching</span>
+                <h3 class="card-title">Judo Is Not Just a Sport — It's a Mental Health Tool</h3>
+                <p class="card-desc">Coach Kwame explains how the discipline, respect, and focus inherent in Judo training have helped student athletes manage exam stress and build resilience.</p>
+                <div class="card-meta">
+                  <span>Coach Kwame Asante</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>14 Apr 2026</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>6 min read</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Post 6 -->
+            <article class="card reveal" data-category="community" aria-label="Blog post: Parent guide to the academy">
+              <div class="card-img-wrap">
+                <img
+                  src="../images/rugby.jpg"
+                  alt="Rugby players competing in a match"
+                  class="card-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="card-tag">🏘️ Community</span>
+                <h3 class="card-title">A Parent's Guide to the SRC Sports Academy</h3>
+                <p class="card-desc">Everything parents need to know — from registration and safety protocols to how you can get involved in supporting your child's athletic journey at Pentecost University.</p>
+                <div class="card-meta">
+                  <span>Academy Admin</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>10 Apr 2026</span>
+                  <span class="card-meta-divider">·</span>
+                  <span>5 min read</span>
+                </div>
+              </div>
+            </article>
+
+          </div><!-- /cards-grid -->
+
+          <!-- Load more -->
+          <div>
+            <button class="btn btn-secondary" id="load-more-btn">
+              <i class="fas fa-plus-circle" aria-hidden="true"></i> Load More Posts
+            </button>
+          </div>
+        </div><!-- /posts column -->
+
+        <!-- ── SIDEBAR ── -->
+        <aside class="blog-sidebar reveal" aria-label="Blog sidebar">
+
+          <!-- Visitor count widget -->
+          <div class="sidebar-widget">
+            <div class="sidebar-widget-title">Page Visits</div>
+            <div class="visitor-counter">
+              <i class="fas fa-eye" aria-hidden="true"></i>
+              Total visitors: <strong id="visitor-count">0</strong>
+            </div>
+          </div>
+
+          <!-- Recent posts -->
+          <div class="sidebar-widget">
+            <div class="sidebar-widget-title">Recent Posts</div>
+            <div class="sidebar-post" role="article" tabindex="0" aria-label="Wrestling officially launches">
+              <img
+                src="../images/wrestling.jpg"
+                alt="Wrestling"
+                class="sidebar-post-thumb"
+                loading="lazy"
+              />
+              
+              <div>
+                <div class="sidebar-post-title">Wrestling Officially Launches at Pentecost University</div>
+                <div class="sidebar-post-date">1 May 2026</div>
+              </div>
+            </div>
+            <div class="sidebar-post" role="article" tabindex="0" aria-label="Top 5 volleyball drills">
+              <img
+                src="../images/volleyball.jpg"
+                alt="Volleyball"
+                class="sidebar-post-thumb"
+                loading="lazy"
+              />
+              <div>
+                <div class="sidebar-post-title">Top 5 Volleyball Drills for Beginners</div>
+                <div class="sidebar-post-date">28 Apr 2026</div>
+              </div>
+            </div>
+            <div class="sidebar-post" role="article" tabindex="0" aria-label="Judo and mental health">
+              <img
+                src="../images/judo.jpg"
+                alt="Judo"
+                class="sidebar-post-thumb"
+                loading="lazy"
+              />
+              <div>
+                <div class="sidebar-post-title">Judo Is Not Just a Sport — It's a Mental Health Tool</div>
+                <div class="sidebar-post-date">14 Apr 2026</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tag cloud -->
+          <div class="sidebar-widget">
+            <div class="sidebar-widget-title">Topics</div>
+            <div class="tag-cloud" role="list" aria-label="Blog topics">
+              <span class="tag-pill" role="listitem">Wrestling</span>
+              <span class="tag-pill" role="listitem">Taekwondo</span>
+              <span class="tag-pill" role="listitem">Judo</span>
+              <span class="tag-pill" role="listitem">Volleyball</span>
+              <span class="tag-pill" role="listitem">Football</span>
+              <span class="tag-pill" role="listitem">Rugby</span>
+              <span class="tag-pill" role="listitem">Ballet</span>
+              <span class="tag-pill" role="listitem">Gymnastics</span>
+              <span class="tag-pill" role="listitem">Coaching</span>
+              <span class="tag-pill" role="listitem">Community</span>
+              <span class="tag-pill" role="listitem">Events</span>
+              <span class="tag-pill" role="listitem">Training Tips</span>
+            </div>
+          </div>
+
+          <!-- Newsletter CTA -->
+          <div class="sidebar-widget sidebar-newsletter">
+            <div class="sidebar-widget-title">Stay Updated</div>
+            <p>
+              Get the latest academy news, events, and sports tips delivered to your inbox.
+            </p>
+            <a href="register.html" class="btn btn-sm btn-newsletter">
+              <i class="fas fa-envelope" aria-hidden="true"></i> Subscribe Now
+            </a>
+          </div>
+
+        </aside>
+
+      </div><!-- /blog-layout grid -->
+    </section>
+
+  </main>
+
+  <!-- COMMENT / ENGAGEMENT SECTION -->
+  <section class="section section-dark" aria-labelledby="engage-heading">
+    <div class="section-header centered reveal">
+      <span class="section-tag">Have Your Say</span>
+      <h2 class="section-title" id="engage-heading">Join the <em>Conversation</em></h2>
+      <p class="section-desc">Share a comment, submit a story idea, or let coaches know what topics you'd like covered next.</p>
+    </div>
+
+    <div class="reveal">
+      <form id="contact-form" novalidate aria-label="Blog comment and story submission form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="comment-name" class="form-label">Full Name *</label>
+            <input type="text" id="comment-name" name="name" class="form-input"
+              placeholder="Kofi Mensah" required aria-required="true" />
+            <span class="form-error" role="alert">Please enter your name.</span>
+          </div>
+          <div class="form-group">
+            <label for="comment-email" class="form-label">Email Address *</label>
+            <input type="email" id="comment-email" name="email" class="form-input"
+              placeholder="kofi@email.com" required aria-required="true" />
+            <span class="form-error" role="alert">Please enter a valid email.</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="comment-university" class="form-label">University</label>
+          <select id="comment-university" name="university" class="form-select">
+            <option value="">Select your university (optional)</option>
+            <option>Pentecost University</option>
+            <option>University of Ghana, Legon</option>
+            <option>Maranatha University College</option>
+            <option>University of Professional Studies, Accra</option>
+            <option>Methodist University</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="comment-type" class="form-label">Submission Type *</label>
+          <select id="comment-type" name="type" class="form-select" required aria-required="true">
+            <option value="">Select a type…</option>
+            <option value="comment">Comment on an article</option>
+            <option value="story">Story idea / tip-off</option>
+            <option value="feedback">General feedback</option>
+            <option value="question">Question for a coach</option>
+          </select>
+          <span class="form-error" role="alert">Please select a submission type.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="comment-body" class="form-label">Your Message *</label>
+          <textarea id="comment-body" name="message" class="form-textarea"
+            placeholder="Write your comment or story idea here…"
+            required aria-required="true"></textarea>
+          <span class="form-error" role="alert">Please enter a message.</span>
+        </div>
+
+        <!-- CAPTCHA -->
+        <div class="captcha-box" role="group" aria-label="CAPTCHA verification">
+          <input type="checkbox" class="captcha-check" id="captcha-check"
+            aria-label="I am not a robot" />
+          <span id="captcha-label" class="captcha-label">I'm not a robot</span>
+          <div class="captcha-badge" aria-hidden="true">🔒<br>Secure</div>
+        </div>
+        <span class="form-error" id="captcha-error" role="alert">Please complete CAPTCHA verification.</span>
+
+        <button type="submit" class="btn btn-primary">
+          <i class="fas fa-paper-plane" aria-hidden="true"></i> Submit
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── Shared footer injected here by nav.js ── -->
+  <div id="footer-placeholder"></div>
+
+    <script src="../js/blog-page.js" defer></script>
+
+</body>
+</html>

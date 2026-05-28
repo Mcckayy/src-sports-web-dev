@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Register for SRC Sports Academy at Pentecost University. Sign up to join our sports programs and subscribe to our newsletter." />
+  <title>Register | SRC Sports Academy – Pentecost University</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="../js/nav.js"  defer></script>
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero" role="banner">
+    <div class="breadcrumb" aria-label="Breadcrumb navigation">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Register</span>
+    </div>
+    <span class="page-hero-tag">Join the Academy</span>
+    <h1 class="page-hero-title">Create Your <em>Account</em></h1>
+    <p class="page-hero-desc">
+      Register to access training sessions, book events, receive updates, and
+      become part of the fastest-growing sports community in Accra.
+    </p>
+  </header>
+
+  <main id="main-content">
+    <section class="section section-dark" aria-labelledby="register-heading">
+      <div class="grid-register">
+
+        <!-- ── REGISTRATION FORM ── -->
+        <div>
+          <h2 class="section-title" id="register-heading">
+            Registration <em>Form</em>
+          </h2>
+
+          <!-- Step progress -->
+          <div class="form-steps" role="list" aria-label="Registration steps">
+            <div class="form-step active" id="step-indicator-1" role="listitem">
+              <div class="form-step-num" aria-hidden="true">1</div>
+              <div class="form-step-label">Personal</div>
+            </div>
+            <div class="form-step" id="step-indicator-2" role="listitem">
+              <div class="form-step-num" aria-hidden="true">2</div>
+              <div class="form-step-label">Sports</div>
+            </div>
+            <div class="form-step" id="step-indicator-3" role="listitem">
+              <div class="form-step-num" aria-hidden="true">3</div>
+              <div class="form-step-label">Confirm</div>
+            </div>
+          </div>
+
+          <form id="register-form" novalidate aria-label="Multi-step registration form" aria-live="polite">
+
+            <!-- ─ Panel 1: Personal Details ─ -->
+            <div class="form-panel active" id="panel-1" aria-labelledby="panel1-heading">
+              <h3 id="panel1-heading">
+                Step 1 — Personal Details
+              </h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="reg-firstname" class="form-label">First Name *</label>
+                  <input type="text" id="reg-firstname" name="firstname" class="form-input"
+                    placeholder="Kofi" required aria-required="true"
+                    autocomplete="given-name" />
+                  <span class="form-error" role="alert">First name is required.</span>
+                </div>
+                <div class="form-group">
+                  <label for="reg-lastname" class="form-label">Last Name *</label>
+                  <input type="text" id="reg-lastname" name="lastname" class="form-input"
+                    placeholder="Mensah" required aria-required="true"
+                    autocomplete="family-name" />
+                  <span class="form-error" role="alert">Last name is required.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-email" class="form-label">Email Address *</label>
+                <input type="email" id="reg-email" name="email" class="form-input"
+                  placeholder="kofi.mensah@email.com" required aria-required="true"
+                  autocomplete="email" />
+                <span class="form-error" role="alert">A valid email address is required.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-phone" class="form-label">Phone Number</label>
+                <input type="tel" id="reg-phone" name="phone" class="form-input"
+                  placeholder="+233 24 000 0000"
+                  autocomplete="tel" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="reg-dob" class="form-label">Date of Birth *</label>
+                  <input type="date" id="reg-dob" name="dob" class="form-input"
+                    required aria-required="true" />
+                  <span class="form-error" role="alert">Date of birth is required.</span>
+                </div>
+                <div class="form-group">
+                  <label for="reg-gender" class="form-label">Gender *</label>
+                  <select id="reg-gender" name="gender" class="form-select"
+                    required aria-required="true">
+                    <option value="">Select…</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Prefer not to say</option>
+                  </select>
+                  <span class="form-error" role="alert">Please select a gender.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-university" class="form-label">University / Institution *</label>
+                <select id="reg-university" name="university" class="form-select"
+                  required aria-required="true">
+                  <option value="">Select your university…</option>
+                  <option>Pentecost University</option>
+                  <option>University of Ghana, Legon</option>
+                  <option>Maranatha University College</option>
+                  <option>University of Professional Studies, Accra</option>
+                  <option>Methodist University</option>
+                  <option>Community Member (no university)</option>
+                  <option>Other</option>
+                </select>
+                <span class="form-error" role="alert">Please select your institution.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-student-id" class="form-label">Student ID (if applicable)</label>
+                <input type="text" id="reg-student-id" name="studentid" class="form-input"
+                  placeholder="e.g. PU/2024/12345" />
+              </div>
+
+              <div class="form-group">
+                <label for="reg-password" class="form-label">Password *</label>
+                <input type="password" id="reg-password" name="password" class="form-input"
+                  placeholder="Min. 8 characters" required aria-required="true"
+                  autocomplete="new-password" minlength="8" />
+                <div class="password-strength-bar" aria-hidden="true">
+                  <div class="password-strength-fill" id="pw-fill"></div>
+                </div>
+                <span class="strength-label" id="pw-label"></span>
+                <span class="form-error" role="alert">Password must be at least 8 characters.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-confirm-password" class="form-label">Confirm Password *</label>
+                <input type="password" id="reg-confirm-password" name="confirm_password"
+                  class="form-input" placeholder="Repeat password"
+                  required aria-required="true"
+                  autocomplete="new-password" />
+                <span class="form-error" id="pw-match-error" role="alert">Passwords do not match.</span>
+              </div>
+
+              <button type="button" class="btn btn-primary" id="next-to-step2">
+                Next: Choose Sports <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div><!-- /panel-1 -->
+
+            <!-- ─ Panel 2: Sport Selection ─ -->
+            <div class="form-panel" id="panel-2" aria-labelledby="panel2-heading">
+              <h3 id="panel2-heading">
+                Step 2 — Choose Your Sports
+              </h3>
+              <p>
+                Select one or more sports you would like to train in. You can always add more later.
+              </p>
+
+              <fieldset>
+                <legend class="form-label">Select Sports (at least one) *</legend>
+                <div class="sport-selector-grid" role="group" aria-label="Sport selection checkboxes">
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="football" aria-label="Football" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">⚽</span>
+                      Football
+                    </span>
+                  </label>
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="rugby" aria-label="Rugby" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">🏉</span>
+                      Rugby
+                    </span>
+                  </label>
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="ballet" aria-label="Ballet" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">🩰</span>
+                      Ballet
+                    </span>
+                  </label>
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="table-tennis" aria-label="Table Tennis" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">🏓</span>
+                      Table Tennis
+                    </span>
+                  </label>
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="handball" aria-label="Handball" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">🤾</span>
+                      Handball
+                    </span>
+                  </label>
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="gymnastics" aria-label="Gymnastics" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">🤸</span>
+                      Gymnastics
+                    </span>
+                  </label>
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="wrestling" aria-label="Wrestling – new sport" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">🤼</span>
+                      Wrestling
+                      <span class="sport-option-new">NEW</span>
+                    </span>
+                  </label>
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="taekwondo" aria-label="Taekwondo – new sport" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">🥋</span>
+                      Taekwondo
+                      <span class="sport-option-new">NEW</span>
+                    </span>
+                  </label>
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="judo" aria-label="Judo – new sport" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">🥋</span>
+                      Judo
+                      <span class="sport-option-new">NEW</span>
+                    </span>
+                  </label>
+
+                  <label class="sport-option">
+                    <input type="checkbox" name="sports" value="volleyball" aria-label="Volleyball – new sport" />
+                    <span class="sport-option-label">
+                      <span class="sport-option-icon" aria-hidden="true">🏐</span>
+                      Volleyball
+                      <span class="sport-option-new">NEW</span>
+                    </span>
+                  </label>
+
+                </div>
+                <span class="form-error" id="sports-error" role="alert">Please select at least one sport.</span>
+              </fieldset>
+
+              <div class="form-group">
+                <label for="reg-experience" class="form-label">Experience Level *</label>
+                <select id="reg-experience" name="experience" class="form-select"
+                  required aria-required="true">
+                  <option value="">Select level…</option>
+                  <option>Complete Beginner</option>
+                  <option>Some Experience (1–2 years)</option>
+                  <option>Intermediate (3–5 years)</option>
+                  <option>Advanced / Competitive</option>
+                  <option>Elite / National-level</option>
+                </select>
+                <span class="form-error" role="alert">Please select your experience level.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-medical" class="form-label">Medical Conditions / Notes</label>
+                <textarea id="reg-medical" name="medical" class="form-textarea"
+                  placeholder="List any medical conditions, injuries, or allergies relevant to sports participation (leave blank if none)."></textarea>
+              </div>
+
+              <div>
+                <button type="button" class="btn btn-secondary" id="back-to-step1">
+                  <i class="fas fa-arrow-left" aria-hidden="true"></i> Back
+                </button>
+                <button type="button" class="btn btn-primary" id="next-to-step3">
+                  Next: Confirm &amp; Subscribe <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div><!-- /panel-2 -->
+
+            <!-- ─ Panel 3: Confirmation & Subscription ─ -->
+            <div class="form-panel" id="panel-3" aria-labelledby="panel3-heading">
+              <h3 id="panel3-heading">
+                Step 3 — Confirm &amp; Subscribe
+              </h3>
+
+              <p>
+                Almost there! Review your preferences and complete your registration.
+              </p>
+
+              <!-- Email subscription -->
+              <div class="form-group">
+                <p class="form-label">Email Subscription Preferences</p>
+                <label class="form-check">
+                  <input type="checkbox" name="sub_news" checked aria-label="Subscribe to academy news" />
+                  <span>Academy News &amp; Announcements</span>
+                </label>
+                <label class="form-check">
+                  <input type="checkbox" name="sub_events" checked aria-label="Subscribe to events and fixtures" />
+                  <span>Events, Fixtures &amp; Schedules</span>
+                </label>
+                <label class="form-check">
+                  <input type="checkbox" name="sub_tips" aria-label="Subscribe to coaching tips" />
+                  <span>Coaching Tips &amp; Training Resources</span>
+                </label>
+                <label class="form-check">
+                  <input type="checkbox" name="sub_community" aria-label="Subscribe to community updates" />
+                  <span>Community &amp; Partner University Updates</span>
+                </label>
+              </div>
+
+              <hr class="divider" />
+
+              <!-- Terms & conditions -->
+              <div class="form-group">
+                <label class="form-check">
+                  <input type="checkbox" id="reg-terms" name="terms" required aria-required="true" />
+                  <span>
+                    I agree to the SRC Sports Academy
+                    <a href="#" class="cal-legend-today" tabindex="0">Terms &amp; Conditions</a>
+                    and
+                    <a href="#" class="cal-legend-today" tabindex="0">Privacy Policy</a>. *
+                  </span>
+                </label>
+                <span class="form-error" role="alert">You must agree to the terms to register.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-check">
+                  <input type="checkbox" id="reg-age" name="age_confirm" required aria-required="true" />
+                  <span>I confirm I am 15 years of age or older. *</span>
+                </label>
+                <span class="form-error" role="alert">You must confirm your age.</span>
+              </div>
+
+              <!-- CAPTCHA -->
+              <div class="captcha-box" role="group" aria-label="CAPTCHA verification">
+                <input type="checkbox" class="captcha-check" id="captcha-check"
+                  aria-label="I am not a robot" />
+                <span id="captcha-label" class="captcha-label">I'm not a robot</span>
+                <div class="captcha-badge" aria-hidden="true">🔒<br>Protected</div>
+              </div>
+              <span class="form-error" id="captcha-error" role="alert">Please complete CAPTCHA verification.</span>
+
+              <div>
+                <button type="button" class="btn btn-secondary" id="back-to-step2">
+                  <i class="fas fa-arrow-left" aria-hidden="true"></i> Back
+                </button>
+                <button type="submit" class="btn btn-primary">
+                  <i class="fas fa-user-check" aria-hidden="true"></i> Complete Registration
+                </button>
+              </div>
+            </div><!-- /panel-3 -->
+
+          </form>
+        </div><!-- /form column -->
+
+        <!-- ── BENEFITS SIDEBAR ── -->
+        <aside aria-label="Registration benefits">
+          <div class="register-benefits">
+            <h3>
+              Why Register?
+            </h3>
+
+            <ul class="benefits-list" role="list">
+              <li class="benefit-item">
+                <span class="benefit-icon" aria-hidden="true">🏆</span>
+                <div>
+                  <strong class="benefit-title">Access All Sports</strong>
+                  <span class="benefit-desc">Train across any of our 10 sports disciplines once registered.</span>
+                </div>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon" aria-hidden="true">📅</span>
+                <div>
+                  <strong class="benefit-title">Priority Booking</strong>
+                  <span class="benefit-desc">Registered members get first access to booking limited-capacity events.</span>
+                </div>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon" aria-hidden="true">🎓</span>
+                <div>
+                  <strong class="benefit-title">Student Discounts</strong>
+                  <span class="benefit-desc">Valid student ID earns discounted session fees across all programs.</span>
+                </div>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon" aria-hidden="true">📰</span>
+                <div>
+                  <strong class="benefit-title">Newsletter Updates</strong>
+                  <span class="benefit-desc">Stay in the loop with fixtures, results, and coaching tips by email.</span>
+                </div>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon" aria-hidden="true">🤝</span>
+                <div>
+                  <strong class="benefit-title">Community Network</strong>
+                  <span class="benefit-desc">Connect with athletes from 5 partner universities across Accra.</span>
+                </div>
+              </li>
+            </ul>
+
+            <hr class="divider" />
+
+            <p>
+              Already registered?
+              <a href="book.html">Book a session →</a>
+            </p>
+          </div>
+        </aside>
+
+      </div><!-- /register-layout -->
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+    <script src="../js/register-page.js" defer></script>
+
+</body>
+</html>

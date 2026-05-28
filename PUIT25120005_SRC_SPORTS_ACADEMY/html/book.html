@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book a training session online at SRC Sports Academy, Pentecost University. Accessible email-based booking form with keyboard navigation." />
+  <title>Book Online | SRC Sports Academy – Pentecost University</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="../js/nav.js"  defer></script>
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero" role="banner">
+    <div class="breadcrumb" aria-label="Breadcrumb navigation">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Book Online</span>
+    </div>
+    <span class="page-hero-tag">Reserve Your Spot</span>
+    <h1 class="page-hero-title">Book a <em>Session</em></h1>
+    <p class="page-hero-desc">
+      Fill in the form below to reserve your training slot. Bookings are confirmed
+      via email within 24 hours. All fields marked * are required.
+    </p>
+  </header>
+
+  <main id="main-content">
+    <section class="section section-dark" aria-labelledby="booking-heading">
+
+      <!-- Booking instructions banner -->
+      <div class="booking-instructions" role="note" aria-label="Booking instructions">
+        <i class="fas fa-info-circle" class="booking-instructions-icon" aria-hidden="true"></i>
+        <div class="booking-instructions-text">
+          <strong>HOW BOOKING WORKS</strong>
+          Submit the form below. You'll receive a confirmation email within 24 hours.
+          Payment is made in-person on your first session. Future online payment integration is planned.
+          For urgent queries call <strong>+233 30 396 4000</strong>.
+        </div>
+      </div>
+
+      <div class="booking-layout">
+
+        <!-- ── BOOKING FORM ── -->
+        <div>
+          <h2 class="section-title" id="booking-heading">
+            Session <em>Request</em> Form
+          </h2>
+
+          <form id="booking-form" novalidate aria-label="Online session booking form"
+            aria-describedby="form-instructions">
+            <p id="form-instructions">
+              All fields marked with an asterisk (*) are required. Use Tab to move between fields.
+            </p>
+
+            <!-- Personal details -->
+            <fieldset>
+              <legend>
+                1. Your Details
+              </legend>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="book-firstname" class="form-label">First Name *</label>
+                  <input type="text" id="book-firstname" name="firstname" class="form-input"
+                    placeholder="Kofi" required aria-required="true"
+                    autocomplete="given-name" />
+                  <span class="form-error" role="alert">First name is required.</span>
+                </div>
+                <div class="form-group">
+                  <label for="book-lastname" class="form-label">Last Name *</label>
+                  <input type="text" id="book-lastname" name="lastname" class="form-input"
+                    placeholder="Mensah" required aria-required="true"
+                    autocomplete="family-name" />
+                  <span class="form-error" role="alert">Last name is required.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="book-email" class="form-label">Email Address * <span>(confirmation sent here)</span></label>
+                <input type="email" id="book-email" name="email" class="form-input"
+                  placeholder="kofi.mensah@email.com" required aria-required="true"
+                  autocomplete="email" />
+                <span class="form-error" role="alert">A valid email address is required.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="book-phone" class="form-label">Phone Number *</label>
+                <input type="tel" id="book-phone" name="phone" class="form-input"
+                  placeholder="+233 24 000 0000" required aria-required="true"
+                  autocomplete="tel" />
+                <span class="form-error" role="alert">Phone number is required.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="book-university" class="form-label">University / Institution *</label>
+                <select id="book-university" name="university" class="form-select"
+                  required aria-required="true">
+                  <option value="">Select your institution…</option>
+                  <option>Pentecost University</option>
+                  <option>University of Ghana, Legon</option>
+                  <option>Maranatha University College</option>
+                  <option>University of Professional Studies, Accra</option>
+                  <option>Methodist University</option>
+                  <option>Community Member (non-student)</option>
+                  <option>Other</option>
+                </select>
+                <span class="form-error" role="alert">Please select your institution.</span>
+              </div>
+            </fieldset>
+
+            <hr class="divider" />
+
+            <!-- Session details -->
+            <fieldset>
+              <legend>
+                2. Session Details
+              </legend>
+
+              <div class="form-group">
+                <label for="book-sport" class="form-label">Sport / Program *</label>
+                <select id="book-sport" name="sport" class="form-select"
+                  required aria-required="true">
+                  <option value="">Select a sport…</option>
+                  <optgroup label="Existing Programs">
+                    <option>⚽ Football</option>
+                    <option>🏉 Rugby</option>
+                    <option>🩰 Ballet</option>
+                    <option>🏓 Table Tennis</option>
+                    <option>🤾 Handball</option>
+                    <option>🤸 Gymnastics</option>
+                  </optgroup>
+                  <optgroup label="New Programs 2026">
+                    <option>🤼 Wrestling (NEW)</option>
+                    <option>🥋 Taekwondo (NEW)</option>
+                    <option>🥋 Judo (NEW)</option>
+                    <option>🏐 Volleyball (NEW)</option>
+                  </optgroup>
+                </select>
+                <span class="form-error" role="alert">Please select a sport.</span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="book-date" class="form-label">Preferred Date *</label>
+                  <input type="date" id="book-date" name="date" class="form-input"
+                    required aria-required="true" />
+                  <span class="form-error" role="alert">Please select a date.</span>
+                </div>
+                <div class="form-group">
+                  <label for="book-time" class="form-label">Preferred Time Slot *</label>
+                  <select id="book-time" name="time" class="form-select"
+                    required aria-required="true">
+                    <option value="">Choose a slot…</option>
+                    <option>Morning – 8:00 AM to 10:00 AM</option>
+                    <option>Morning – 10:00 AM to 12:00 PM</option>
+                    <option>Afternoon – 12:00 PM to 2:00 PM</option>
+                    <option>Afternoon – 2:00 PM to 4:00 PM</option>
+                    <option>Evening – 4:00 PM to 6:00 PM</option>
+                    <option>Evening – 6:00 PM to 8:00 PM</option>
+                  </select>
+                  <span class="form-error" role="alert">Please select a time slot.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="book-session-type" class="form-label">Session Type *</label>
+                <select id="book-session-type" name="session_type" class="form-select"
+                  required aria-required="true">
+                  <option value="">Select session type…</option>
+                  <option>Trial Session (first-time visitor)</option>
+                  <option>Regular Training Session</option>
+                  <option>Private One-on-One Coaching</option>
+                  <option>Group Training (team)</option>
+                  <option>Competition Preparation</option>
+                </select>
+                <span class="form-error" role="alert">Please select a session type.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="book-level" class="form-label">Experience Level *</label>
+                <select id="book-level" name="level" class="form-select"
+                  required aria-required="true">
+                  <option value="">Select level…</option>
+                  <option>Complete Beginner</option>
+                  <option>Some Experience (1–2 years)</option>
+                  <option>Intermediate (3–5 years)</option>
+                  <option>Advanced / Competitive</option>
+                </select>
+                <span class="form-error" role="alert">Please select your level.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="book-participants" class="form-label">Number of Participants *</label>
+                <select id="book-participants" name="participants" class="form-select"
+                  required aria-required="true">
+                  <option value="">Select…</option>
+                  <option value="1">1 (just me)</option>
+                  <option value="2">2 people</option>
+                  <option value="3">3–5 people</option>
+                  <option value="4">6–10 people</option>
+                  <option value="5">11+ people (team booking)</option>
+                </select>
+                <span class="form-error" role="alert">Please select number of participants.</span>
+              </div>
+            </fieldset>
+
+            <hr class="divider" />
+
+            <!-- Additional info -->
+            <fieldset>
+              <legend>
+                3. Additional Information
+              </legend>
+
+              <div class="form-group">
+                <label for="book-medical" class="form-label">Medical / Special Requirements</label>
+                <textarea id="book-medical" name="medical" class="form-textarea"
+                  placeholder="List any injuries, medical conditions, or accessibility requirements we should know about. (Optional)"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="book-notes" class="form-label">Additional Notes</label>
+                <textarea id="book-notes" name="notes" class="form-textarea"
+                  placeholder="Any specific goals, preferences, or questions for the coach…"></textarea>
+              </div>
+
+              <!-- Accessibility preferences -->
+              <div class="form-group">
+                <p class="form-label">Accessibility Preferences (select all that apply)</p>
+                <label class="form-check">
+                  <input type="checkbox" name="access_wheelchair" aria-label="Wheelchair accessible facilities required" />
+                  <span>Wheelchair accessible facilities needed</span>
+                </label>
+                <label class="form-check">
+                  <input type="checkbox" name="access_interpreter" aria-label="Sign language interpreter needed" />
+                  <span>Sign language interpreter needed</span>
+                </label>
+                <label class="form-check">
+                  <input type="checkbox" name="access_other" aria-label="Other accessibility need" />
+                  <span>Other (please specify in notes above)</span>
+                </label>
+              </div>
+
+              <!-- Subscription to reminders -->
+              <div class="form-group">
+                <label class="form-check">
+                  <input type="checkbox" name="sub_reminders" checked
+                    aria-label="Receive email reminders about my booking" />
+                  <span>Send me email reminders about this booking</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <hr class="divider" />
+
+            <!-- CAPTCHA -->
+            <div class="captcha-box" role="group" aria-label="CAPTCHA security verification">
+              <input type="checkbox" class="captcha-check" id="captcha-check"
+                aria-label="I am not a robot – security check" />
+              <span id="captcha-label" class="captcha-label">I'm not a robot</span>
+              <div class="captcha-badge" aria-hidden="true">🔒<br>Secured</div>
+            </div>
+            <span class="form-error" id="captcha-error" role="alert">
+              Please complete CAPTCHA verification before submitting.
+            </span>
+
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-calendar-check" aria-hidden="true"></i>
+              Submit Booking Request
+            </button>
+
+            <p>
+              Your booking request will be confirmed by email within 24 hours.
+            </p>
+
+          </form>
+        </div><!-- /form column -->
+
+        <!-- ── BOOKING INFO SIDEBAR ── -->
+        <aside aria-label="Booking information and calendar">
+
+          <!-- Mini Calendar -->
+          <div class="mini-calendar" aria-label="May 2026 calendar">
+            <div class="mini-calendar-header">
+              <button class="mini-calendar-nav" aria-label="Previous month">‹</button>
+              <span class="mini-calendar-title">May 2026</span>
+              <button class="mini-calendar-nav" aria-label="Next month">›</button>
+            </div>
+            <div class="mini-calendar-grid" role="grid" aria-label="Calendar dates for May 2026">
+              <div class="cal-day-name" aria-label="Sunday">Su</div>
+              <div class="cal-day-name" aria-label="Monday">Mo</div>
+              <div class="cal-day-name" aria-label="Tuesday">Tu</div>
+              <div class="cal-day-name" aria-label="Wednesday">We</div>
+              <div class="cal-day-name" aria-label="Thursday">Th</div>
+              <div class="cal-day-name" aria-label="Friday">Fr</div>
+              <div class="cal-day-name" aria-label="Saturday">Sa</div>
+              <!-- Week 1 -->
+              <div class="cal-day empty">&nbsp;</div>
+              <div class="cal-day empty">&nbsp;</div>
+              <div class="cal-day empty">&nbsp;</div>
+              <div class="cal-day past" role="gridcell" aria-label="May 1, past">1</div>
+              <div class="cal-day past" role="gridcell" aria-label="May 2, past">2</div>
+              <div class="cal-day past" role="gridcell" aria-label="May 3, past">3</div>
+              <div class="cal-day past" role="gridcell" aria-label="May 4, past">4</div>
+              <!-- Week 2 -->
+              <div class="cal-day past" role="gridcell" aria-label="May 5, past">5</div>
+              <div class="cal-day past" role="gridcell" aria-label="May 6, past">6</div>
+              <div class="cal-day past" role="gridcell" aria-label="May 7, past">7</div>
+              <div class="cal-day today selected" role="gridcell" aria-label="May 8, today" tabindex="0">8</div>
+              <div class="cal-day" role="gridcell" aria-label="May 9" tabindex="0">9</div>
+              <div class="cal-day" role="gridcell" aria-label="May 10" tabindex="0">10</div>
+              <div class="cal-day has-event" role="gridcell" aria-label="May 11, event day" tabindex="0" title="Gymnastics · Table Tennis">11</div>
+              <!-- Week 3 -->
+              <div class="cal-day" role="gridcell" tabindex="0">12</div>
+              <div class="cal-day has-event" role="gridcell" aria-label="May 13, event day" tabindex="0" title="Football · Wrestling">13</div>
+              <div class="cal-day" role="gridcell" tabindex="0">14</div>
+              <div class="cal-day" role="gridcell" tabindex="0">15</div>
+              <div class="cal-day" role="gridcell" tabindex="0">16</div>
+              <div class="cal-day has-event" role="gridcell" aria-label="May 17, event day" tabindex="0" title="Judo · Volleyball">17</div>
+              <div class="cal-day" role="gridcell" tabindex="0">18</div>
+              <!-- Week 4 -->
+              <div class="cal-day" role="gridcell" tabindex="0">19</div>
+              <div class="cal-day has-event" role="gridcell" aria-label="May 20, Taekwondo Trials" tabindex="0" title="Taekwondo Trials 9am">20</div>
+              <div class="cal-day" role="gridcell" tabindex="0">21</div>
+              <div class="cal-day" role="gridcell" tabindex="0">22</div>
+              <div class="cal-day" role="gridcell" tabindex="0">23</div>
+              <div class="cal-day" role="gridcell" tabindex="0">24</div>
+              <div class="cal-day" role="gridcell" tabindex="0">25</div>
+              <!-- Week 5 -->
+              <div class="cal-day" role="gridcell" tabindex="0">26</div>
+              <div class="cal-day" role="gridcell" tabindex="0">27</div>
+              <div class="cal-day" role="gridcell" tabindex="0">28</div>
+              <div class="cal-day" role="gridcell" tabindex="0">29</div>
+              <div class="cal-day" role="gridcell" tabindex="0">30</div>
+              <div class="cal-day" role="gridcell" tabindex="0">31</div>
+              <div class="cal-day empty">&nbsp;</div>
+            </div>
+            <div class="cal-legend" aria-label="Calendar legend">
+              <span><span class="cal-legend-event">■</span> Event day</span>
+              <span><span class="cal-legend-today">■</span> Today</span>
+            </div>
+          </div>
+
+          <!-- Session Rates -->
+          <div class="info-card">
+            <div class="info-card-title">Session Rates (2026)</div>
+            <div class="info-item">
+              <i class="fas fa-graduation-cap info-item-icon" aria-hidden="true"></i>
+              <div class="info-item-text">
+                <strong>Student (PU)</strong>
+                GHS 20 per session / GHS 65–80 per month
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-university info-item-icon" aria-hidden="true"></i>
+              <div class="info-item-text">
+                <strong>Partner University</strong>
+                GHS 25 per session / GHS 75–90 per month
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-users info-item-icon" aria-hidden="true"></i>
+              <div class="info-item-text">
+                <strong>Community Member</strong>
+                GHS 35 per session / GHS 100–120 per month
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-star info-item-icon" aria-hidden="true"></i>
+              <div class="info-item-text">
+                <strong>Private Coaching</strong>
+                GHS 80 per hour (by arrangement)
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Slots visual -->
+          <div class="info-card">
+            <div class="info-card-title">Today's Available Slots</div>
+            <div class="slots-grid" role="group" aria-label="Today's available training time slots">
+              <button class="slot-btn" aria-label="8:00 AM slot – available">8:00 AM</button>
+              <button class="slot-btn full" disabled aria-label="10:00 AM slot – full">10:00 AM<br><small>FULL</small></button>
+              <button class="slot-btn" aria-label="12:00 PM slot – available">12:00 PM</button>
+              <button class="slot-btn" aria-label="2:00 PM slot – available">2:00 PM</button>
+              <button class="slot-btn selected" aria-label="4:00 PM slot – selected">4:00 PM</button>
+              <button class="slot-btn full" disabled aria-label="6:00 PM slot – full">6:00 PM<br><small>FULL</small></button>
+            </div>
+            <p class="slot-hint">
+              Click a slot to select it. Full slots are unavailable.
+            </p>
+          </div>
+
+          <!-- Contact info -->
+          <div class="info-card">
+            <div class="info-card-title">Need Help?</div>
+            <div class="info-item">
+              <i class="fas fa-phone info-item-icon" aria-hidden="true"></i>
+              <div class="info-item-text">
+                <strong>Call Us</strong>
+                +233 30 396 4000 (Mon–Fri, 8 AM–6 PM)
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope info-item-icon" aria-hidden="true"></i>
+              <div class="info-item-text">
+                <strong>Email</strong>
+                sports@pentvars.edu.gh
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt info-item-icon" aria-hidden="true"></i>
+              <div class="info-item-text">
+                <strong>Location</strong>
+                Sports Complex, Pentecost University, Sowutuom, Accra
+              </div>
+            </div>
+          </div>
+
+        </aside>
+
+      </div><!-- /booking-layout -->
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+    <script src="../js/book-page.js" defer></script>
+
+</body>
+</html>

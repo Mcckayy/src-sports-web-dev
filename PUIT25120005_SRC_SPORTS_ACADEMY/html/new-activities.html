@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="New sports at SRC Sports Academy – Wrestling, Taekwondo, Judo, and Volleyball. Enroll today!" />
+  <title>New Activities | SRC Sports Academy – Pentecost University</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+    <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy Home">
+      <div class="nav-logo-icon" aria-hidden="true">🏆</div>
+      <div class="nav-logo-text"><span class="logo-main">SRC SPORTS</span><span class="logo-sub">Academy · Pentecost University</span></div>
+    </a>
+    <div class="nav-search" role="search">
+      <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Search sports, events…" aria-label="Search the site" autocomplete="off" />
+      <button class="nav-search-btn" aria-label="Submit search"><i class="fas fa-search" aria-hidden="true"></i></button>
+    </div>
+    <div id="search-results" role="listbox" aria-label="Search results"></div>
+    <ul class="nav-menu" role="menubar">
+      <li role="none"><a href="index.html"          class="nav-link" role="menuitem">Home</a></li>
+      <li role="none"><a href="about.html"           class="nav-link" role="menuitem">About</a></li>
+      <li role="none"><a href="new-activities.html"  class="nav-link active" role="menuitem">New Sports</a></li>
+      <li role="none"><a href="events.html"          class="nav-link" role="menuitem">Events</a></li>
+      <li role="none"><a href="blog.html"            class="nav-link" role="menuitem">Blog</a></li>
+      <li role="none"><a href="register.html"        class="nav-link" role="menuitem">Register</a></li>
+      <li role="none"><a href="book.html"            class="nav-link nav-cta" role="menuitem">Book Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  </nav>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation">
+    <a href="index.html"          class="nav-link">Home</a>
+    <a href="about.html"          class="nav-link">About</a>
+    <a href="new-activities.html" class="nav-link active">New Sports</a>
+    <a href="events.html"         class="nav-link">Events</a>
+    <a href="blog.html"           class="nav-link">Blog</a>
+    <a href="register.html"       class="nav-link">Register</a>
+    <a href="book.html"           class="nav-link nav-cta">📅 Book Now</a>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero" role="banner">
+    <div class="breadcrumb" aria-label="Breadcrumb navigation">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">New Activities</span>
+    </div>
+    <span class="page-hero-tag">Expanding Our Offering</span>
+    <h1 class="page-hero-title">New Sports <em>Programs</em></h1>
+    <p class="page-hero-desc">The SRC Sports Academy has secured funding to launch four exciting new disciplines. Enroll early — spaces are limited!</p>
+  </header>
+
+  <!-- NEW ACTIVITIES GRID -->
+  <section class="section section-dark" aria-labelledby="new-sports-heading">
+    <div class="section-header centered reveal">
+      <span class="section-tag">2026 Additions</span>
+      <h2 class="section-title" id="new-sports-heading">Discover the <em>New</em> Sports</h2>
+      <p class="section-desc">Four world-class disciplines now available at Pentecost University's SRC Sports Academy.</p>
+    </div>
+
+    <div class="new-activity-grid">
+
+      <!-- Wrestling -->
+      <article class="activity-card reveal" id="wrestling" aria-labelledby="wrestling-title">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/2024_Olympic_Wrestling_-_W53_final_USA_vs_Japan_%28cropped%29.jpg/640px-2024_Olympic_Wrestling_-_W53_final_USA_vs_Japan_%28cropped%29.jpg"
+          alt="Two wrestlers competing on the mat at the 2024 Olympics"
+          class="activity-card-img"
+          loading="lazy"
+          onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=640&q=80'"
+        />
+        <div class="activity-card-overlay">
+          <span class="activity-card-level">NEW · All Levels</span>
+          <h3 class="activity-card-title" id="wrestling-title">🤼 Wrestling</h3>
+        </div>
+      </article>
+
+      <!-- Taekwondo -->
+      <article class="activity-card reveal" id="taekwondo" aria-labelledby="taekwondo-title">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Taekwondo_at_the_2012_Summer_Olympics.jpg/640px-Taekwondo_at_the_2012_Summer_Olympics.jpg"
+          alt="Taekwondo competitors sparring at the 2012 Olympics"
+          class="activity-card-img"
+          loading="lazy"
+          onerror="this.src='https://images.unsplash.com/photo-1555597673-b21d5c935865?w=640&q=80'"
+        />
+        <div class="activity-card-overlay">
+          <span class="activity-card-level">NEW · Beginner Friendly</span>
+          <h3 class="activity-card-title" id="taekwondo-title">🥋 Taekwondo</h3>
+        </div>
+      </article>
+
+      <!-- Judo -->
+      <article class="activity-card reveal" id="judo" aria-labelledby="judo-title">
+        <img
+          src="../images/judo.jpg"
+          alt="Judo throw performed at Athens 2004 Olympics"
+          class="activity-card-img"
+          loading="lazy"
+          onerror="this.src='https://images.unsplash.com/photo-1566441512418-88b7ea5c9de3?w=640&q=80'"
+        />
+        <div class="activity-card-overlay">
+          <span class="activity-card-level">NEW · All Levels</span>
+          <h3 class="activity-card-title" id="judo-title">🥋 Judo</h3>
+        </div>
+      </article>
+
+      <!-- Volleyball -->
+      <article class="activity-card reveal" id="volleyball" aria-labelledby="volleyball-title">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Volleyball_2012_Olympics_Women_BRA_vs_USA_%28cropped%29.jpg/640px-Volleyball_2012_Olympics_Women_BRA_vs_USA_%28cropped%29.jpg"
+          alt="Women's volleyball match at the 2012 Olympics"
+          class="activity-card-img"
+          loading="lazy"
+          onerror="this.src='https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=640&q=80'"
+        />
+        <div class="activity-card-overlay">
+          <span class="activity-card-level">NEW · Indoor & Beach</span>
+          <h3 class="activity-card-title" id="volleyball-title">🏐 Volleyball</h3>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- DETAIL CARDS -->
+  <section class="section section-dark2" aria-labelledby="details-heading">
+    <div class="section-header centered reveal">
+      <span class="section-tag">Program Details</span>
+      <h2 class="section-title" id="details-heading">What to <em>Expect</em></h2>
+    </div>
+
+    <div class="cards-grid">
+      <div class="card reveal">
+        <div class="card-img-wrap">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/2024_Olympic_Wrestling_-_W53_final_USA_vs_Japan_%28cropped%29.jpg/640px-2024_Olympic_Wrestling_-_W53_final_USA_vs_Japan_%28cropped%29.jpg"
+            alt="Olympic wrestling match" class="card-img" loading="lazy"
+            onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=640&q=80'" />
+        </div>
+        <div class="card-body">
+          <span class="card-tag">🤼 Wrestling</span>
+          <h3 class="card-title">Strength, Technique & Control</h3>
+          <p class="card-desc">Our wrestling program covers freestyle and Greco-Roman styles, focusing on takedowns, escapes, and competitive strategy. Suitable for all fitness levels, led by certified FILA coaches.</p>
+          <div class="flex-gap-8">
+            <span>MON & WED · 4–6PM</span>
+            <span>GHS 80/month</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-img-wrap">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Taekwondo_at_the_2012_Summer_Olympics.jpg/640px-Taekwondo_at_the_2012_Summer_Olympics.jpg"
+            alt="Taekwondo sparring" class="card-img" loading="lazy"
+            onerror="this.src='https://images.unsplash.com/photo-1555597673-b21d5c935865?w=640&q=80'" />
+        </div>
+        <div class="card-body">
+          <span class="card-tag">🥋 Taekwondo</span>
+          <h3 class="card-title">Speed, Power & Precision Kicking</h3>
+          <p class="card-desc">Taekwondo builds explosive kicking techniques, self-defence skills, and mental focus. Students progress through a structured belt ranking system from white belt to black belt.</p>
+          <div class="flex-gap-8">
+            <span>TUE & FRI · 5–7PM</span>
+            <span>GHS 75/month</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-img-wrap">
+          <img src="../images/judo.jpg"
+            alt="Judo throw at Athens Olympics" class="card-img" loading="lazy"
+            onerror="this.src='https://images.unsplash.com/photo-1566441512418-88b7ea5c9de3?w=640&q=80'" />
+        </div>
+        <div class="card-body">
+          <span class="card-tag">🥋 Judo</span>
+          <h3 class="card-title">Balance, Leverage & Throws</h3>
+          <p class="card-desc">Judo ("the gentle way") teaches throwing techniques, groundwork, and joint locks. Great for self-defence, fitness, and mental discipline. World Judo Federation curriculum applied.</p>
+          <div class="flex-gap-8">
+            <span>WED & SAT · 3–5PM</span>
+            <span>GHS 75/month</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-img-wrap">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Volleyball_2012_Olympics_Women_BRA_vs_USA_%28cropped%29.jpg/640px-Volleyball_2012_Olympics_Women_BRA_vs_USA_%28cropped%29.jpg"
+            alt="Women's volleyball match" class="card-img" loading="lazy"
+            onerror="this.src='https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=640&q=80'" />
+        </div>
+        <div class="card-body">
+          <span class="card-tag">🏐 Volleyball</span>
+          <h3 class="card-title">Serve, Set, Spike & Defend</h3>
+          <p class="card-desc">Volleyball at SRC Academy covers indoor 6-a-side and beach volleyball. Training includes serving, setting, spiking, and blocking. Join our inter-university league this semester!</p>
+          <div class="flex-gap-8">
+            <span>MON / THU / SAT</span>
+            <span>GHS 65/month</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Q&A / FORUM -->
+  <section class="section section-dark" aria-labelledby="forum-heading">
+    <div class="section-header reveal">
+      <span class="section-tag">Community Q&amp;A</span>
+      <h2 class="section-title" id="forum-heading">Questions & <em>Answers</em></h2>
+      <p class="section-desc">Have questions about the new programs? Browse community Q&amp;A or submit your own.</p>
+    </div>
+
+    <div class="qa-layout reveal">
+      <!-- Existing threads -->
+      <div>
+        <div class="forum-section" id="forum-list" role="list" aria-label="Forum threads">
+
+          <div class="forum-thread" role="listitem">
+            <div class="forum-thread-header">
+              <div class="forum-thread-q">Do I need prior experience for Taekwondo?</div>
+              <div class="forum-thread-meta">Kofi A. · 2 May 2026</div>
+            </div>
+            <button class="forum-thread-toggle" aria-expanded="false">+ Show Answer</button>
+            <div class="forum-thread-body" role="region" aria-label="Answer">
+              No prior experience is needed! Our Taekwondo program starts from white belt. All equipment including doboks and protective gear is provided for the first session. You just need comfortable sportswear and enthusiasm.
+            </div>
+          </div>
+
+          <div class="forum-thread" role="listitem">
+            <div class="forum-thread-header">
+              <div class="forum-thread-q">Can community members (non-students) join Wrestling?</div>
+              <div class="forum-thread-meta">Ama D. · 28 Apr 2026</div>
+            </div>
+            <button class="forum-thread-toggle" aria-expanded="false">+ Show Answer</button>
+            <div class="forum-thread-body" role="region" aria-label="Answer">
+              Yes! The SRC Sports Academy is open to the wider Accra community. Community members from nearby areas and partner universities including UG Legon, UPSA, Methodist University and Maranatha University College are welcome to enroll at the same rates as Pentecost University students.
+            </div>
+          </div>
+
+          <div class="forum-thread" role="listitem">
+            <div class="forum-thread-header">
+              <div class="forum-thread-q">Is there a Volleyball league or competition?</div>
+              <div class="forum-thread-meta">Nana B. · 25 Apr 2026</div>
+            </div>
+            <button class="forum-thread-toggle" aria-expanded="false">+ Show Answer</button>
+            <div class="forum-thread-body" role="region" aria-label="Answer">
+              Absolutely! We're launching an Inter-University Volleyball Tournament in June 2026, featuring teams from all five universities. Top players will also be nominated for national selection trials. Register now to secure your spot on the team.
+            </div>
+          </div>
+
+          <div class="forum-thread" role="listitem">
+            <div class="forum-thread-header">
+              <div class="forum-thread-q">What is the minimum age for Judo training?</div>
+              <div class="forum-thread-meta">Yaw K. · 20 Apr 2026</div>
+            </div>
+            <button class="forum-thread-toggle" aria-expanded="false">+ Show Answer</button>
+            <div class="forum-thread-body" role="region" aria-label="Answer">
+              Judo training at SRC Sports Academy is open to participants aged 15 and above. For younger athletes under 15, we recommend our Gymnastics and Ballet programs which are excellent for developing the foundational body awareness and flexibility that makes for excellent judoka.
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- New question form -->
+      <div>
+        <div class="forum-section">
+          <h3>ASK A QUESTION</h3>
+          <form id="forum-form" novalidate aria-label="Submit a forum question">
+            <div class="form-group">
+              <label for="forum-name" class="form-label">Your Name *</label>
+              <input type="text" id="forum-name" class="form-input" placeholder="e.g. Kofi Mensah" required aria-required="true" />
+            </div>
+            <div class="form-group">
+              <label for="forum-university" class="form-label">University</label>
+              <select id="forum-university" class="form-select">
+                <option value="">Select your university</option>
+                <option>Pentecost University</option>
+                <option>University of Ghana, Legon</option>
+                <option>Maranatha University College</option>
+                <option>University of Professional Studies, Accra</option>
+                <option>Methodist University</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="forum-question" class="form-label">Your Question *</label>
+              <textarea id="forum-question" class="form-textarea" placeholder="Ask anything about the new sports programs…" required aria-required="true"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Submit Question
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-mid">
+    <div class="reveal">
+      <h2 class="section-title">Ready to <em>Enroll?</em></h2>
+      <p class="section-desc">Spaces for new programs are filling fast. Register and book your first trial session today.</p>
+      <div class="flex-justify-center flex-gap-14">
+        <a href="register.html" class="btn btn-primary"><i class="fas fa-user-plus" aria-hidden="true"></i> Register Now</a>
+        <a href="book.html"     class="btn btn-gold"><i class="fas fa-calendar-check" aria-hidden="true"></i> Book a Trial</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy Home">
+          <div class="nav-logo-icon" aria-hidden="true">🏆</div>
+          <div class="nav-logo-text"><span class="logo-main">SRC SPORTS</span><span class="logo-sub">Academy · Pentecost University</span></div>
+        </a>
+        <p class="footer-brand-desc">Empowering athletes and building a vibrant sports culture across the university and Accra community.</p>
+        <div class="footer-social" aria-label="Social media links">
+          <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Twitter/X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" class="footer-social-link" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Pages</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"         class="footer-link">Home</a></li>
+          <li><a href="about.html"          class="footer-link">About</a></li>
+          <li><a href="new-activities.html" class="footer-link">New Activities</a></li>
+          <li><a href="events.html"         class="footer-link">Events</a></li>
+          <li><a href="blog.html"           class="footer-link">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Get Involved</h3>
+        <ul class="footer-links">
+          <li><a href="register.html" class="footer-link">Register</a></li>
+          <li><a href="book.html"     class="footer-link">Book a Session</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Contact</h3>
+        <ul class="footer-links">
+          <li><span class="footer-link"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Sowutuom, Accra, Ghana</span></li>
+          <li><span class="footer-link"><i class="fas fa-envelope" aria-hidden="true"></i> sports@pentvars.edu.gh</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SRC Sports Academy, Pentecost University. All rights reserved.</span>
+      <span>Images: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> (CC Licensed)</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

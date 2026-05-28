@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SRC Sports Academy – Pentecost University. Discover world-class sports training in Football, Rugby, Wrestling, Taekwondo, Judo, Volleyball and more." />
+  <title>Home | SRC Sports Academy – Pentecost University</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- jQuery (required for on-page search) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- Shared nav partial injects navbar + footer, then calls __srcInitMain -->
+  <script src="../js/nav.js"  defer></script>
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- ── Shared navbar injected by nav.js ── -->
+  <div id="nav-placeholder"></div>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION  –  with local autoplay video
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Welcome to SRC Sports Academy">
+
+    <!-- Background video wrapper -->
+    <div class="hero-video-wrap" id="hero-video-wrap">
+
+      <!--
+        Poster image: shown immediately while the video buffers.
+        Stored locally at ../images/hero-poster.jpg
+      -->
+      <img
+        src="../images/hero-poster.jpg"
+        alt=""
+        class="hero-poster"
+        aria-hidden="true"
+      />
+
+      <!--
+        Local MP4 video: ../images/hero-bg.mp4
+        All four autoplay attributes are required:
+          autoplay  – starts without user gesture
+          muted     – required by browsers to allow autoplay
+          loop      – keeps playing indefinitely
+          playsinline – prevents iOS from going fullscreen
+        preload="auto" tells the browser to buffer the whole file early.
+      -->
+      <video
+        id="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        aria-hidden="true"
+      >
+        <source src="../images/hero-bg.mp4" type="video/mp4" />
+        <!-- Browser does not support HTML5 video — poster image remains visible -->
+      </video>
+
+    </div><!-- /hero-video-wrap -->
+
+    <!-- Dark gradient overlay -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Hero content -->
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span aria-hidden="true">★</span> Pentecost University · SRC Initiative
+      </div>
+      <h1 class="hero-title">
+        FORGE YOUR<br><em>GREATNESS</em>
+      </h1>
+      <p class="hero-subtitle">
+        The SRC Sports Academy — where champions from Pentecost University and
+        the wider Accra community train, compete, and grow across 10+ world-class
+        sports disciplines.
+      </p>
+      <div class="hero-actions">
+        <a href="book.html"  class="btn btn-primary">
+          <i class="fas fa-calendar-check" aria-hidden="true"></i> Book a Session
+        </a>
+        <a href="about.html" class="btn btn-secondary">
+          <i class="fas fa-play-circle" aria-hidden="true"></i> Discover More
+        </a>
+      </div>
+    </div><!-- /hero-content -->
+
+    <!-- Stats strip (bottom-right) -->
+    <div class="hero-stats" aria-label="Academy statistics">
+      <div class="hero-stat">
+        <div class="hero-stat-num">10<span>+</span></div>
+        <div class="hero-stat-label">Sports</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">500<span>+</span></div>
+        <div class="hero-stat-label">Athletes</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">4<span>★</span></div>
+        <div class="hero-stat-label">New Programs</div>
+      </div>
+    </div>
+
+  </section><!-- /hero -->
+
+  <!-- ═══════════════════════════════════════════
+       NEWS TICKER
+  ═══════════════════════════════════════════ -->
+  <div class="highlight-strip" aria-label="Latest news" role="marquee">
+    <div class="highlight-ticker" aria-hidden="true">
+      <span class="highlight-ticker-item">Wrestling Now Open for Enrollment</span>
+      <span class="highlight-ticker-item">Taekwondo Trials — 20th May 2026</span>
+      <span class="highlight-ticker-item">Inter-University Volleyball Tournament — June 2026</span>
+      <span class="highlight-ticker-item">Judo Belt Grading — June 2026</span>
+      <span class="highlight-ticker-item">Football Season Begins July 2026</span>
+      <span class="highlight-ticker-item">Community Sports Day — 21st June 2026 · Free Entry</span>
+      <!-- Duplicate set so the ticker loops seamlessly -->
+      <span class="highlight-ticker-item">Wrestling Now Open for Enrollment</span>
+      <span class="highlight-ticker-item">Taekwondo Trials — 20th May 2026</span>
+      <span class="highlight-ticker-item">Inter-University Volleyball Tournament — June 2026</span>
+      <span class="highlight-ticker-item">Judo Belt Grading — June 2026</span>
+      <span class="highlight-ticker-item">Football Season Begins July 2026</span>
+      <span class="highlight-ticker-item">Community Sports Day — 21st June 2026 · Free Entry</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       VISITOR COUNTER BAR
+  ═══════════════════════════════════════════ -->
+  <section class="visitor-strip">
+    <div class="flex-between-wrap">
+      <div class="visitor-counter" aria-live="polite" aria-atomic="true">
+        <i class="fas fa-eye" aria-hidden="true"></i>
+        Page visits: <strong id="visitor-count">0</strong>
+      </div>
+      <div class="flex-gap-8">
+        <a href="register.html" class="btn btn-sm btn-outline">
+          <i class="fas fa-user-plus" aria-hidden="true"></i> Join Now
+        </a>
+        <a href="book.html" class="btn btn-sm btn-primary">
+          <i class="fas fa-bolt" aria-hidden="true"></i> Book Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ALL SPORTS  –  images served from ../images/
+  ═══════════════════════════════════════════ -->
+  <section class="section section-dark2" id="sports" aria-labelledby="sports-heading">
+    <div class="section-header centered reveal">
+      <span class="section-tag">Our Programs</span>
+      <h2 class="section-title" id="sports-heading">All Sports <em>Offered</em></h2>
+      <p class="section-desc">
+        From contact combat to graceful ballet — SRC Sports Academy welcomes
+        athletes of every discipline and skill level.
+      </p>
+    </div>
+
+    <div class="sports-grid">
+
+      <!-- ── EXISTING SPORTS ── -->
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <img
+            src="../images/football.jpg"
+            alt="Football – players competing during a high-energy match"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">⚽ Football</div>
+          <div class="sport-card-meta">All levels &nbsp;·&nbsp; Mon / Wed / Fri</div>
+        </div>
+      </article>
+
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <img
+            src="../images/rugby.jpg"
+            alt="Rugby – players in a competitive scrum formation"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">🏉 Rugby</div>
+          <div class="sport-card-meta">All levels &nbsp;·&nbsp; Tue / Thu</div>
+        </div>
+      </article>
+
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <img
+            src="../images/ballet.jpg"
+            alt="Ballet – dancers rehearsing classical ballet in the studio"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">🩰 Ballet</div>
+          <div class="sport-card-meta">Beginner – Advanced &nbsp;·&nbsp; Sat</div>
+        </div>
+      </article>
+
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <img
+            src="../images/table tennis.jpg"
+            alt="Table Tennis – player executing a powerful forehand stroke"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">🏓 Table Tennis</div>
+          <div class="sport-card-meta">All levels &nbsp;·&nbsp; Daily</div>
+        </div>
+      </article>
+
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <img
+            src="../images/handball.jpg"
+            alt="Handball – attacking player driving towards the goal"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">🤾 Handball</div>
+          <div class="sport-card-meta">Intermediate+ &nbsp;·&nbsp; Tue / Sat</div>
+        </div>
+      </article>
+
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <img
+            src="../images/gymnastics.jpg"
+            alt="Gymnastics – athlete performing an acrobatic floor routine"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">🤸 Gymnastics</div>
+          <div class="sport-card-meta">Beginner – Elite &nbsp;·&nbsp; Mon / Thu</div>
+        </div>
+      </article>
+
+      <!-- ── NEW SPORTS ── -->
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <span class="sport-card-new" aria-label="New sport">NEW</span>
+          <img
+            src="../images/wrestling.jpg"
+            alt="Wrestling – two athletes competing in a wrestling bout"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">🤼 Wrestling</div>
+          <div class="sport-card-meta">All levels &nbsp;·&nbsp; Mon / Wed</div>
+        </div>
+      </article>
+
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <span class="sport-card-new" aria-label="New sport">NEW</span>
+          <img
+            src="../images/taekwondo.jpg"
+            alt="Taekwondo – martial artist executing a spinning kick"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">🥋 Taekwondo</div>
+          <div class="sport-card-meta">Beginner+ &nbsp;·&nbsp; Tue / Fri</div>
+        </div>
+      </article>
+
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <span class="sport-card-new" aria-label="New sport">NEW</span>
+          <img
+            src="../images/judo.jpg"
+            alt="Judo – athlete performing an ippon throw during competition"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">🥋 Judo</div>
+          <div class="sport-card-meta">All levels &nbsp;·&nbsp; Wed / Sat</div>
+        </div>
+      </article>
+
+      <article class="sport-card reveal">
+        <div class="sport-card-img-wrap">
+          <span class="sport-card-new" aria-label="New sport">NEW</span>
+          <img
+            src="../images/volleyball.jpg"
+            alt="Volleyball – player spiking the ball over the net"
+            class="sport-card-img"
+            loading="lazy"
+            width="640" height="400"
+          />
+        </div>
+        <div class="sport-card-body">
+          <div class="sport-card-name">🏐 Volleyball</div>
+          <div class="sport-card-meta">All levels &nbsp;·&nbsp; Mon / Thu / Sat</div>
+        </div>
+      </article>
+
+    </div><!-- /sports-grid -->
+
+    <div class="text-center mt-40">
+      <a href="new-activities.html" class="btn btn-outline">
+        Explore New Sports <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       EMBEDDED MEDIA SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="section section-dark" aria-labelledby="media-heading">
+    <div class="section-header centered reveal">
+      <span class="section-tag">Media Coverage</span>
+      <h2 class="section-title" id="media-heading">Sports <em>Highlights</em></h2>
+      <p class="section-desc">
+        Watch global sports coverage and Olympic moments that inspire our
+        athletes every day.
+      </p>
+    </div>
+
+    <div class="grid-media">
+      <div class="reveal">
+        <h3 class="media-label">
+          Olympics Highlights
+        </h3>
+        <div class="media-embed">
+          <iframe
+            src="https://www.youtube.com/embed/RDKl7Xy-Wes?si=yJSGmUOUxFC5jeF5"
+            title="Olympic Games Highlights Video"
+            allowfullscreen
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            aria-label="Embedded Olympic highlights video from YouTube"
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <h3 class="media-label">
+          Combat Sports Action
+        </h3>
+        <div class="media-embed">
+          <iframe
+            src="https://www.youtube.com/embed/Ox7k4ZpOWZg?si=z0YbR2dDjCywrC5i"
+            title="Combat Sports Compilation Video"
+            allowfullscreen
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            aria-label="Embedded combat sports compilation from YouTube"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PARTNER UNIVERSITIES
+  ═══════════════════════════════════════════ -->
+  <section class="section section-mid" aria-labelledby="community-heading">
+    <div class="section-header centered reveal">
+      <span class="section-tag">Community Network</span>
+      <h2 class="section-title" id="community-heading">Partner <em>Universities</em></h2>
+      <p class="section-desc">
+        SRC Sports Academy welcomes student athletes from across the Accra
+        university community.
+      </p>
+    </div>
+
+    <div class="flex-justify-center"
+         role="list" aria-label="Partner universities">
+      <div role="listitem" class="reveal"
+           class="uni-pill">
+        🏛️ Pentecost University
+      </div>
+      <div role="listitem" class="reveal"
+           class="uni-pill">
+        🏛️ University of Ghana, Legon
+      </div>
+      <div role="listitem" class="reveal"
+           class="uni-pill">
+        🏛️ Maranatha University College
+      </div>
+      <div role="listitem" class="reveal"
+           class="uni-pill">
+        🏛️ University of Professional Studies, Accra
+      </div>
+      <div role="listitem" class="reveal"
+           class="uni-pill">
+        🏛️ Methodist University
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CALL TO ACTION
+  ═══════════════════════════════════════════ -->
+  <section class="section-cta"
+           aria-labelledby="cta-heading">
+    <div class="reveal">
+      <span class="section-tag">Ready to Start?</span>
+      <h2 class="section-title" id="cta-heading" class="section-title-centered-cta">
+        Start Your <em>Journey</em> Today
+      </h2>
+      <p class="section-desc section-desc-cta">
+        Register now and become part of the fastest-growing sports community
+        in Accra. Training sessions, competitions, and community — all in one place.
+      </p>
+      <div class="flex-justify-center flex-gap-14">
+        <a href="register.html" class="btn btn-primary">
+          <i class="fas fa-user-plus" aria-hidden="true"></i> Register Now
+        </a>
+        <a href="book.html" class="btn btn-gold">
+          <i class="fas fa-calendar-check" aria-hidden="true"></i> Book a Session
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Shared footer injected by nav.js ── -->
+  <div id="footer-placeholder"></div>
+
+</body>
+</html>
