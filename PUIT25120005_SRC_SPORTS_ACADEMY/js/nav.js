@@ -8,13 +8,21 @@
 (function () {
   /* ── 1. Build the full nav HTML ── */
   function buildNav(activePage) {
+
+  /* Detect if we are in root or in html/ subfolder */
+  function getPagePath(page) {
+    var inSub = window.location.pathname.indexOf('/html/') !== -1;
+    if (page === 'index.html') return inSub ? '../index.html' : 'index.html';
+    return inSub ? page : 'html/' + page;
+  }
+
     const pages = [
-      { href: 'index.html',          label: 'Home',       id: 'home' },
-      { href: 'about.html',          label: 'About',      id: 'about' },
-      { href: 'new-activities.html', label: 'New Sports', id: 'new-activities' },
-      { href: 'events.html',         label: 'Events',     id: 'events' },
-      { href: 'blog.html',           label: 'Blog',       id: 'blog' },
-      { href: 'register.html',       label: 'Register',   id: 'register' },
+      { href: getPagePath('index.html'),          label: 'Home',       id: 'home' },
+      { href: getPagePath('about.html'),          label: 'About',      id: 'about' },
+      { href: getPagePath('new-activities.html'), label: 'New Sports', id: 'new-activities' },
+      { href: getPagePath('events.html'),         label: 'Events',     id: 'events' },
+      { href: getPagePath('blog.html'),           label: 'Blog',       id: 'blog' },
+      { href: getPagePath('register.html'),       label: 'Register',   id: 'register' },
     ];
 
     const desktopLinks = pages.map(p => `
@@ -38,7 +46,7 @@
       <!-- ===== SHARED NAVBAR (injected by nav.js) ===== -->
       <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
 
-        <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy – Home">
+        <a href="${getPagePath('index.html')}" class="nav-logo" aria-label="SRC Sports Academy – Home">
           <div class="nav-logo-icon" aria-hidden="true">🏆</div>
           <div class="nav-logo-text">
             <span class="logo-main">SRC SPORTS</span>
@@ -68,7 +76,7 @@
         <ul class="nav-menu" role="menubar" aria-label="Primary navigation">
           ${desktopLinks}
           <li role="none">
-            <a href="book.html"
+            <a href="${getPagePath('book.html')}"
                class="nav-link nav-cta${activePage === 'book' ? ' active' : ''}"
                role="menuitem"
                ${activePage === 'book' ? 'aria-current="page"' : ''}>
@@ -92,7 +100,7 @@
       <!-- ===== MOBILE MENU (injected by nav.js) ===== -->
       <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation">
         ${mobileLinks}
-        <a href="book.html"
+        <a href="${getPagePath('book.html')}"
            class="nav-link nav-cta${activePage === 'book' ? ' active' : ''}"
            style="text-align:center;margin-top:8px;"
            ${activePage === 'book' ? 'aria-current="page"' : ''}>
@@ -111,7 +119,7 @@
 
           <!-- Brand column -->
           <div>
-            <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:14px;" aria-label="SRC Sports Academy Home">
+            <a href="${getPagePath('index.html')}" class="nav-logo" style="display:inline-flex;margin-bottom:14px;" aria-label="SRC Sports Academy Home">
               <div class="nav-logo-icon" aria-hidden="true">🏆</div>
               <div class="nav-logo-text">
                 <span class="logo-main">SRC SPORTS</span>
@@ -136,7 +144,7 @@
           <div>
             <h3 class="footer-col-title">Pages</h3>
             <ul class="footer-links" role="list">
-              <li><a href="index.html"          class="footer-link">Home</a></li>
+              <li><a href="${getPagePath('index.html')}" class="footer-link">Home</a></li>
               <li><a href="about.html"           class="footer-link">About</a></li>
               <li><a href="new-activities.html"  class="footer-link">New Activities</a></li>
               <li><a href="events.html"          class="footer-link">Events</a></li>
@@ -149,7 +157,7 @@
             <h3 class="footer-col-title">Get Involved</h3>
             <ul class="footer-links" role="list">
               <li><a href="register.html"        class="footer-link">Register</a></li>
-              <li><a href="book.html"            class="footer-link">Book a Session</a></li>
+              <li><a href="${getPagePath('book.html')}"            class="footer-link">Book a Session</a></li>
               <li><a href="blog.html"            class="footer-link">Community Blog</a></li>
               <li><a href="new-activities.html"  class="footer-link">New Sports</a></li>
             </ul>
